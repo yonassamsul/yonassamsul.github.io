@@ -6,14 +6,16 @@
   <title>Kebijakan Privasi - Block Puzzle</title>
   <style>
     :root {
-      --primary: #3b53a0;
-      --primary-dark: #182036;
-      --accent: #facc15;
-      --bg: #f4f6fb;
+      --bg: #f5f5f4;
       --card: #ffffff;
-      --text: #1e293b;
-      --muted: #64748b;
-      --border: #e2e8f0;
+      --surface-subtle: #fafaf9;
+      --text-heading: #1c1917;
+      --text-body: #292524;
+      --text-muted: #57534e;
+      --border: #e7e5e4;
+      --border-strong: #d6d3d1;
+      --pill-bg: #f5f5f4;
+      --link: #1f2937;
     }
 
     * {
@@ -25,58 +27,60 @@
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-      padding: 20px 16px 48px;
+      color: var(--text-body);
+      line-height: 1.75;
+      padding: 28px 16px 56px;
+      -webkit-font-smoothing: antialiased;
     }
 
     .container {
-      max-width: 800px;
+      max-width: 760px;
       margin: 0 auto;
       background: var(--card);
-      border-radius: 16px;
-      box-shadow: 0 10px 25px rgba(24, 32, 54, 0.08);
+      border-radius: 14px;
+      box-shadow: 0 4px 20px rgba(28, 25, 23, 0.05);
       overflow: hidden;
       border: 1px solid var(--border);
     }
 
     header {
-      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
-      color: #ffffff;
-      padding: 36px 28px;
-      text-align: center;
+      background-color: var(--surface-subtle);
+      color: var(--text-heading);
+      padding: 36px 32px 30px;
+      border-bottom: 1px solid var(--border);
     }
 
     header h1 {
       font-size: 1.85rem;
       font-weight: 800;
-      letter-spacing: 0.5px;
-      margin-bottom: 8px;
+      letter-spacing: -0.01em;
+      color: var(--text-heading);
+      margin-bottom: 6px;
     }
 
     header p {
-      font-size: 0.95rem;
-      color: #cbd5e1;
+      font-size: 0.98rem;
+      color: var(--text-muted);
     }
 
     .badge {
       display: inline-block;
       margin-top: 14px;
-      padding: 6px 14px;
-      background: rgba(250, 204, 21, 0.16);
-      color: var(--accent);
-      border: 1px solid rgba(250, 204, 21, 0.4);
+      padding: 5px 13px;
+      background-color: var(--pill-bg);
+      color: var(--text-muted);
+      border: 1px solid var(--border-strong);
       border-radius: 999px;
       font-size: 0.82rem;
       font-weight: 600;
     }
 
     main {
-      padding: 32px 28px;
+      padding: 34px 32px;
     }
 
     section {
-      margin-bottom: 28px;
+      margin-bottom: 30px;
     }
 
     section:last-child {
@@ -84,17 +88,22 @@
     }
 
     h2 {
-      font-size: 1.2rem;
+      font-size: 1.15rem;
       font-weight: 700;
-      color: var(--primary-dark);
-      margin-bottom: 10px;
-      padding-bottom: 6px;
-      border-bottom: 2px solid var(--border);
+      color: var(--text-heading);
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
     }
 
     p {
       margin-bottom: 12px;
       font-size: 0.97rem;
+      color: var(--text-body);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
     }
 
     ul {
@@ -104,39 +113,53 @@
 
     li {
       margin-bottom: 8px;
+      color: var(--text-body);
+    }
+
+    li:last-child {
+      margin-bottom: 0;
     }
 
     a {
-      color: var(--primary);
-      text-decoration: none;
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: var(--border-strong);
       font-weight: 600;
     }
 
     a:hover {
-      text-decoration: underline;
+      color: var(--text-heading);
+      text-decoration-color: var(--text-heading);
     }
 
     .info-box {
-      background: #f8fafc;
-      border-left: 4px solid var(--primary);
-      padding: 14px 16px;
-      border-radius: 0 8px 8px 0;
-      margin-top: 10px;
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--text-muted);
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin-top: 14px;
       font-size: 0.94rem;
+      color: var(--text-body);
     }
 
     footer {
       text-align: center;
-      padding: 20px 28px;
-      background: #f8fafc;
+      padding: 20px 32px;
+      background-color: var(--surface-subtle);
       border-top: 1px solid var(--border);
-      color: var(--muted);
+      color: var(--text-muted);
       font-size: 0.85rem;
     }
 
     @media (max-width: 600px) {
+      body {
+        padding: 16px 12px 40px;
+      }
+
       header {
-        padding: 28px 20px;
+        padding: 28px 20px 24px;
       }
 
       header h1 {
@@ -146,6 +169,10 @@
       main {
         padding: 24px 20px;
       }
+
+      footer {
+        padding: 18px 20px;
+      }
     }
   </style>
 </head>
@@ -154,59 +181,65 @@
     <header>
       <h1>Kebijakan Privasi</h1>
       <p>Aplikasi Permainan <strong>Block Puzzle</strong> oleh <strong>ANSEB STUDIO</strong></p>
-      <span class="badge">Berlaku Efektif: 19 November 2026</span>
+      <span class="badge">Berlaku Efektif: 1 Desember 2026</span>
     </header>
 
     <main>
       <section>
         <h2>1. Pendahuluan</h2>
         <p>
-          <strong>ANSEB STUDIO</strong> membangun aplikasi permainan <strong>Block Puzzle</strong> sebagai aplikasi yang didukung oleh iklan. Layanan ini disediakan oleh <strong>ANSEB STUDIO</strong> dan ditujukan untuk digunakan sebagaimana adanya.
+          <strong>ANSEB STUDIO</strong> mengembangkan aplikasi permainan <strong>Block Puzzle</strong> sebagai layanan permainan gratis yang didukung oleh iklan. Layanan ini disediakan oleh <strong>ANSEB STUDIO</strong> dan ditujukan untuk digunakan sebagaimana adanya.
         </p>
         <p>
-          Halaman ini digunakan untuk memberi tahu pengunjung dan pengguna mengenai kebijakan kami terkait pengumpulan, penggunaan, dan pengungkapan informasi apabila seseorang memutuskan untuk menggunakan aplikasi <strong>Block Puzzle</strong>.
+          Halaman ini menjelaskan kebijakan kami terkait pengelolaan data lokal, penggunaan layanan analitik, serta layanan iklan pihak ketiga saat Anda menggunakan aplikasi <strong>Block Puzzle</strong>.
         </p>
       </section>
 
       <section>
         <h2>2. Pengumpulan dan Penggunaan Informasi</h2>
         <p>
-          Kami tidak meminta, mengumpulkan, atau menyimpan informasi identitas pribadi pengguna secara langsung (seperti nama lengkap, alamat surat elektronik, nomor telepon, maupun lokasi geografis presisi) di server kami.
+          Kami tidak meminta, mengumpulkan, atau menyimpan data identitas pribadi pengguna secara langsung (seperti nama lengkap, alamat email, nomor telepon, maupun lokasi geografis presisi) di server milik kami.
         </p>
         <p>
-          Namun, aplikasi ini menggunakan layanan pihak ketiga yang dapat mengumpulkan informasi pengidentifikasi perangkat untuk keperluan penayangan iklan, analitik performa, dan stabilitas aplikasi.
+          Namun, aplikasi ini terintegrasi dengan layanan resmi pihak ketiga (analitik dan iklan) yang dapat mengumpulkan pengidentifikasi teknis perangkat secara anonim untuk keperluan pengukuran performa permainan, statistik penggunaan fitur, stabilitas aplikasi, serta penayangan iklan.
         </p>
       </section>
 
       <section>
         <h2>3. Penyimpanan Data Lokal di Perangkat</h2>
         <p>
-          Untuk menjaga kenyamanan bermain, aplikasi <strong>Block Puzzle</strong> menyimpan data progres dan preferensi secara lokal di penyimpanan internal perangkat Anda, meliputi:
+          Untuk menjaga kenyamanan bermain tanpa memerlukan pembuatan akun, aplikasi <strong>Block Puzzle</strong> menyimpan progres permainan dan preferensi pengaturan secara lokal pada penyimpanan internal perangkat Anda, meliputi:
         </p>
         <ul>
-          <li>Skor tertinggi (<em>High Score</em>) permainan.</li>
-          <li>Pengaturan tampilan pratinjau posisi blok, petunjuk kontrol, serta preferensi getaran (<em>haptic feedback</em>).</li>
+          <li>Skor tertinggi (<em>High Score</em>) dan progres penyelesaian level pada mode <strong>Journey</strong>.</li>
+          <li>Perolehan koin tertinggi serta total akumulasi koin yang dikumpulkan pada mode <strong>Klasik</strong>.</li>
+          <li>Preferensi bahasa antarmuka (Bahasa Indonesia atau English), pengaturan musik latar, efek suara balok, getaran (<em>haptic feedback</em>), pratinjau posisi blok, serta teks petunjuk kontrol.</li>
         </ul>
         <p>
-          Data lokal tersebut hanya tersimpan di perangkat Anda dan dapat dihapus kapan saja dengan membersihkan data aplikasi atau menghapus instalasi aplikasi.
+          Seluruh data lokal tersebut hanya tersimpan di perangkat Anda dan dapat dihapus kapan saja melalui menu pengaturan aplikasi di perangkat atau dengan menghapus instalasi aplikasi.
         </p>
       </section>
 
       <section>
-        <h2>4. Layanan Pihak Ketiga dan Iklan</h2>
+        <h2>4. Layanan Pihak Ketiga, Analitik, dan Iklan</h2>
         <p>
-          Aplikasi ini menggunakan layanan pihak ketiga yang memiliki kebijakan privasinya masing-masing terkait cara mereka mengelola data teknis perangkat (seperti ID Iklan Google / <em>Advertising ID</em>, alamat IP, versi sistem operasi, dan laporan kerusakan aplikasi):
+          Aplikasi ini menggunakan layanan pihak ketiga yang memiliki kebijakan privasinya masing-masing terkait pengelolaan data teknis perangkat (seperti ID Iklan Google / <em>Advertising ID</em>, pengidentifikasi instansi aplikasi anonim, interaksi dalam permainan seperti pemilihan mode, penyelesaian level, skor akhir, serta informasi versi OS dan perangkat):
         </p>
         <ul>
           <li>
             <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
-              Google Play Services
-            </a>
+              Google Play Services &amp; Google Play In-App Updates
+            </a> — digunakan untuk dukungan layanan dasar Android serta pengecekan ketersediaan pembaruan versi aplikasi di Google Play Store.
+          </li>
+          <li>
+            <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">
+              Google Analytics for Firebase
+            </a> — digunakan untuk mengumpulkan statistik interaksi permainan secara anonim dan agregat guna meningkatkan kualitas pengalaman bermain serta keseimbangan level.
           </li>
           <li>
             <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">
               Google AdMob
-            </a>
+            </a> — digunakan untuk menayangkan iklan berhadiah (<em>Rewarded Ads</em>) ketika pemain memilih menonton iklan untuk melanjutkan permainan.
           </li>
         </ul>
       </section>
@@ -217,36 +250,40 @@
           Aplikasi <strong>Block Puzzle</strong> hanya mengakses fungsi dasar perangkat yang diperlukan agar permainan berjalan optimal:
         </p>
         <ul>
-          <li><strong>Akses Internet &amp; Status Jaringan:</strong> Digunakan untuk memuat materi iklan, membuka halaman Kebijakan Privasi, serta mengarahkan pengguna ke halaman penilaian aplikasi di Google Play Store.</li>
-          <li><strong>Kontrol Getaran (<em>Vibration / Haptic</em>):</strong> Digunakan untuk memberikan umpan balik getaran halus saat pemain memilih atau memasang blok ke dalam bingkai.</li>
+          <li><strong>Akses Internet &amp; Status Jaringan:</strong> Digunakan untuk memuat iklan berhadiah, mengirimkan statistik analitik permainan secara anonim, memeriksa pembaruan aplikasi di Google Play Store, membuka halaman Kebijakan Privasi, serta mengarahkan pengguna ke halaman ulasan Google Play Store.</li>
+          <li><strong>Kontrol Getaran (<em>Vibration / Haptic</em>):</strong> Digunakan untuk memberikan umpan balik getaran halus saat pemain memilih, menyeret, memasang balok, atau menyelesaikan garis.</li>
+          <li><strong>Pemutaran Audio:</strong> Digunakan untuk memutar musik latar dan efek suara permainan sesuai pengaturan yang Anda aktifkan.</li>
         </ul>
       </section>
 
       <section>
-        <h2>6. Keamanan Data</h2>
+        <h2>6. Kontrol Pengguna dan Keamanan Data</h2>
         <p>
-          Kami menghargai kepercayaan Anda dalam menggunakan aplikasi kami. Kami tidak menjual, menyewakan, atau memperdagangkan data pengguna kepada pihak mana pun. Seluruh komunikasi jaringan yang dilakukan oleh layanan pihak ketiga di dalam aplikasi menggunakan protokol enkripsi standar industri (HTTPS).
+          Kami tidak menjual, menyewakan, atau memperdagangkan data pengguna kepada pihak mana pun. Seluruh komunikasi jaringan yang dilakukan oleh layanan pihak ketiga di dalam aplikasi dilindungi menggunakan protokol enkripsi standar industri (HTTPS).
+        </p>
+        <p>
+          Anda dapat mengatur ulang atau membatasi personalisasi iklan kapan saja melalui menu <strong>Pengaturan Perangkat &rarr; Google &rarr; Iklan (Ads)</strong> pada perangkat Android Anda.
         </p>
       </section>
 
       <section>
         <h2>7. Privasi Anak-Anak</h2>
         <p>
-          Layanan ini tidak secara sadar mengumpulkan informasi identitas pribadi dari anak-anak di bawah usia 13 tahun. Apabila Anda adalah orang tua atau wali dan mengetahui bahwa anak Anda telah memberikan informasi pribadi melalui layanan pihak ketiga terkait, silakan hubungi kami agar kami dapat mengambil tindakan yang diperlukan.
+          Layanan ini tidak secara sadar mengumpulkan informasi identitas pribadi dari anak-anak di bawah usia 13 tahun. Apabila Anda adalah orang tua atau wali dan mengetahui bahwa anak Anda telah memberikan informasi pribadi melalui layanan pihak ketiga terkait, silakan hubungi kami agar kami dapat segera mengambil tindakan yang diperlukan.
         </p>
       </section>
 
       <section>
         <h2>8. Perubahan pada Kebijakan Privasi Ini</h2>
         <p>
-          Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu menyesuaikan pembaruan fitur aplikasi maupun ketentuan kebijakan platform. Setiap perubahan akan langsung dipublikasikan pada halaman ini beserta tanggal pembaruannya.
+          Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu menyesuaikan pembaruan fitur permainan maupun ketentuan kebijakan Google Play. Setiap perubahan akan dipublikasikan langsung pada halaman ini beserta tanggal pembaruannya.
         </p>
       </section>
 
       <section>
         <h2>9. Hubungi Kami</h2>
         <p>
-          Jika Anda memiliki pertanyaan atau saran mengenai Kebijakan Privasi aplikasi <strong>Block Puzzle</strong>, silakan hubungi <strong>ANSEB DEVELOPER</strong> melalui kontak resmi pengembang yang tercantum pada halaman aplikasi <strong>Block Puzzle</strong> di Google Play Store.
+          Jika Anda memiliki pertanyaan atau saran mengenai Kebijakan Privasi aplikasi <strong>Block Puzzle</strong>, silakan hubungi <strong>ANSEB STUDIO</strong> melalui kontak resmi pengembang yang tercantum pada halaman aplikasi <strong>Block Puzzle</strong> di Google Play Store.
         </p>
         <div class="info-box">
           <strong>Pengembang:</strong> ANSEB STUDIO<br>
@@ -256,9 +293,8 @@
     </main>
 
     <footer>
-      &copy; 2026 ANSEB STUDIO.
+      &copy; 2026 ANSEB STUDIO. Seluruh hak cipta dilindungi.
     </footer>
   </div>
 </body>
 </html>
-
