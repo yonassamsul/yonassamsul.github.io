@@ -9,24 +9,24 @@
       margin: 0;
       font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
       line-height: 1.7;
-      color: #1b2b3a;
-      background: #eff6fc;
+      color: #1f2937;
+      background: #f9fafb;
     }
     header {
-      background: linear-gradient(135deg, #a3cff1, #f1e3a3);
+      background: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
       padding: 32px 20px;
     }
     header h1 {
       margin: 0 auto;
       max-width: 760px;
       font-size: 26px;
-      color: #0f2a3d;
+      color: #111827;
     }
     header p {
       margin: 6px auto 0;
       max-width: 760px;
-      color: #0f2a3d;
-      opacity: 0.8;
+      color: #4b5563;
     }
     main {
       max-width: 760px;
@@ -35,25 +35,46 @@
     }
     section {
       background: #ffffff;
-      border-radius: 16px;
-      padding: 18px 20px;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 20px 22px;
       margin-bottom: 16px;
     }
     h2 {
-      margin: 0 0 8px;
-      font-size: 19px;
-      color: #2b5f86;
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: #111827;
     }
     h3 {
-      margin: 16px 0 4px;
-      font-size: 16px;
+      margin: 16px 0 6px;
+      font-size: 15px;
+      color: #374151;
     }
-    ul { padding-left: 22px; margin: 8px 0; }
-    a { color: #2b5f86; word-break: break-word; }
+    ul, ol {
+      padding-left: 22px;
+      margin: 8px 0;
+    }
+    li {
+      margin-bottom: 4px;
+    }
+    a {
+      color: #111827;
+      text-decoration: underline;
+      word-break: break-word;
+    }
+    .notice-box {
+      background: #f3f4f6;
+      border-left: 3px solid #6b7280;
+      padding: 12px 14px;
+      border-radius: 6px;
+      margin: 12px 0;
+      font-size: 14px;
+      color: #374151;
+    }
     footer {
       text-align: center;
       font-size: 13px;
-      color: #5a6b7a;
+      color: #6b7280;
       padding: 0 20px 32px;
     }
   </style>
@@ -66,78 +87,91 @@
 </header>
 
 <main>
-  <p><strong>Terakhir diperbarui:</strong> 30 Oktober 2026</p>
+  <p><strong>Terakhir diperbarui:</strong> 4 Desember 2026</p>
 
   <p>
     Kebijakan privasi ini menjelaskan bagaimana aplikasi
     <strong>Cek Ongkir dan Resi - Indonesia</strong> ("Aplikasi") yang
-    dikembangkan oleh <strong>Anseb Studio</strong> ("kami") menangani
-    informasi saat Anda menggunakannya. Dengan menggunakan Aplikasi, Anda
-    menyetujui kebijakan ini.
+    dikembangkan oleh <strong>Anseb Studio</strong> ("kami") mengumpulkan,
+    menggunakan, menyimpan, dan menghapus informasi saat Anda menggunakan
+    layanan kami. Dengan menggunakan Aplikasi, Anda menyetujui kebijakan ini.
   </p>
 
   <section>
     <h2>1. Tentang Aplikasi</h2>
     <p>
-      Aplikasi membantu Anda melacak status paket menggunakan nomor resi dan
-      memeriksa perkiraan tarif pengiriman antar wilayah di Indonesia.
+      Aplikasi membantu Anda menghitung perkiraan tarif pengiriman paket antar
+      wilayah di Indonesia dan melacak status perjalanan nomor resi dari
+      berbagai jasa ekspedisi.
     </p>
   </section>
 
   <section>
-    <h2>2. Informasi yang kami kumpulkan</h2>
+    <h2>2. Informasi yang Kami Kumpulkan</h2>
     <p>
-      <strong>Kami tidak meminta Anda membuat akun</strong>, dan kami tidak
-      mengumpulkan nama, alamat email, nomor telepon, kontak, maupun lokasi
-      GPS Anda.
-    </p>
-    <p>
-      Saat Anda menggunakan fitur Aplikasi, data berikut dikirim ke layanan
-      pihak ketiga untuk menampilkan hasil:
+      Untuk mengelola akses fitur dan kuota penggunaan, Aplikasi memproses
+      kategori informasi berikut:
     </p>
     <ul>
-      <li><strong>Cek Resi:</strong> nomor resi dan kurir yang Anda pilih.</li>
       <li>
-        <strong>Cek Ongkir:</strong> wilayah asal dan tujuan (sampai tingkat
-        kecamatan), kurir, dan berat paket yang Anda masukkan.
+        <strong>Informasi Akun:</strong> Saat Anda mendaftar atau masuk
+        menggunakan Akun Google maupun alamat email, kami menyimpan ID
+        pengguna unik (UID), alamat email, dan status verifikasi email untuk
+        otentikasi akun.
       </li>
       <li>
-        <strong>Daftar wilayah:</strong> Aplikasi mengambil daftar provinsi,
-        kabupaten/kota, kecamatan, dan kelurahan.
+        <strong>Data Kuota Poin:</strong> Saldo poin yang terhubung dengan ID
+        akun Anda disimpan di server database kami untuk mencatat pemakaian
+        layanan cek ongkir dan cek resi.
+      </li>
+      <li>
+        <strong>Data Pencarian Ongkir dan Resi:</strong> Nomor resi, kode
+        kurir, lokasi asal, lokasi tujuan, dan berat paket yang Anda masukkan
+        dikirim untuk memproses hasil pencarian.
+      </li>
+      <li>
+        <strong>Data Lokal di Perangkat Anda:</strong> Aplikasi menyimpan
+        maksimal 5 riwayat pencarian nomor resi terakhir dan daftar wilayah
+        secara lokal di perangkat Anda (cache) agar dapat diakses lebih cepat.
+        Data lokal ini terhapus jika Anda menghapus data aplikasi atau
+        mencopot pemasangan Aplikasi.
       </li>
     </ul>
     <p>
-      Kami tidak menyimpan data di server milik kami, dan Aplikasi tidak
-      menyimpan riwayat nomor resi atau pencarian Anda.
-    </p>
-    <p>
-      <strong>Data yang disimpan di perangkat Anda:</strong> daftar wilayah
-      disimpan sementara di perangkat (cache) agar tidak diunduh berulang.
-      Data ini hanya berada di perangkat Anda dan terhapus jika Anda menghapus
-      data atau mencopot pemasangan Aplikasi.
+      Kami tidak mengumpulkan kontak telepon, foto, file pribadi, maupun lokasi
+      GPS perangkat Anda.
     </p>
   </section>
 
   <section>
-    <h2>3. Layanan pihak ketiga</h2>
+    <h2>3. Layanan Pihak Ketiga</h2>
 
     <h3>a. Binderbyte</h3>
     <p>
-      Nomor resi, kode kurir, wilayah, dan berat paket dikirim ke layanan
-      <strong>Binderbyte</strong> (binderbyte.com) untuk mengambil data
-      pelacakan, tarif, dan daftar wilayah. Seperti pada setiap permintaan
-      internet, alamat IP perangkat Anda dapat diterima oleh Binderbyte.
-      Pengelolaan data oleh Binderbyte tunduk pada kebijakan mereka:
-      <a href="[tautan kebijakan privasi Binderbyte]">kebijakan privasi Binderbyte</a>.
+      Nomor resi, kode kurir, wilayah asal dan tujuan, serta berat paket
+      dikirim ke layanan <strong>Binderbyte</strong> (<a href="https://binderbyte.com">binderbyte.com</a>)
+      untuk mengambil data pelacakan, tarif pengiriman, dan daftar wilayah.
+      Seperti pada setiap permintaan internet, alamat IP dapat diterima oleh
+      server penyedia layanan.
     </p>
 
-    <h3>b. Google AdMob</h3>
+    <h3>b. Google Firebase</h3>
+    <p>
+      Aplikasi menggunakan layanan <strong>Google Firebase</strong> (Firebase
+      Authentication, Cloud Firestore, dan Play Integrity / App Check) untuk
+      pengelolaan login akun, penyimpanan saldo poin, serta perlindungan
+      keamanan aplikasi dari penyalahgunaan. Kebijakan privasi Google berlaku
+      pada layanan ini:
+      <a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>.
+    </p>
+
+    <h3>c. Google AdMob</h3>
     <p>
       Aplikasi menampilkan iklan melalui <strong>Google AdMob</strong>. AdMob
       dapat mengumpulkan dan menggunakan pengenal perangkat (seperti
-      Advertising ID), alamat IP, dan informasi perangkat serta penggunaan
-      untuk menayangkan dan mengukur iklan, termasuk iklan yang
-      dipersonalisasi sesuai kebijakan Google. Informasi lebih lanjut:
+      Advertising ID), alamat IP, serta informasi interaksi perangkat untuk
+      menayangkan dan mengukur iklan sesuai kebijakan Google. Informasi lebih
+      lanjut:
     </p>
     <ul>
       <li>
@@ -148,80 +182,136 @@
       </li>
     </ul>
     <p>
-      Anda dapat mengatur atau menonaktifkan personalisasi iklan lewat
-      pengaturan perangkat Android Anda (Pengaturan → Google → Iklan).
+      Anda dapat mengatur atau menonaktifkan personalisasi iklan melalui
+      pengaturan perangkat Android Anda (Pengaturan &rarr; Google &rarr; Iklan).
     </p>
   </section>
 
   <section>
-    <h2>4. Izin aplikasi</h2>
+    <h2>4. Izin Aplikasi</h2>
     <p>
-      Aplikasi memerlukan akses <strong>internet</strong> untuk mengambil data
-      pelacakan, tarif, wilayah, dan iklan. Aplikasi tidak meminta izin
-      kamera, mikrofon, kontak, penyimpanan, maupun lokasi.
+      Aplikasi memerlukan akses <strong>internet</strong> dan status jaringan
+      untuk melakukan autentikasi akun, memperbarui saldo poin, mengambil data
+      tarif dan resi, serta menampilkan iklan. Aplikasi tidak meminta izin
+      kamera, mikrofon, kontak, maupun lokasi GPS.
     </p>
   </section>
 
   <section>
-    <h2>5. Penggunaan informasi</h2>
+    <h2>5. Penggunaan Informasi</h2>
     <p>Informasi digunakan hanya untuk:</p>
     <ul>
-      <li>menampilkan status pengiriman dan perkiraan tarif yang Anda minta, dan</li>
-      <li>menampilkan iklan yang membantu pengoperasian Aplikasi.</li>
+      <li>memverifikasi identitas akun dan menjaga keamanan akses pengguna;</li>
+      <li>menyimpan dan memperbarui saldo kuota poin akun Anda;</li>
+      <li>menampilkan perkiraan tarif pengiriman dan status perjalanan paket; serta</li>
+      <li>menampilkan iklan untuk mendukung pengoperasian Aplikasi.</li>
     </ul>
-    <p>Kami tidak menjual data pribadi Anda.</p>
+    <p>Kami tidak menjual atau menyewakan data pribadi Anda kepada pihak mana pun.</p>
   </section>
 
   <section>
-    <h2>6. Keamanan</h2>
+    <h2>6. Keamanan Data</h2>
     <p>
-      Data dikirim melalui koneksi internet ke layanan pihak ketiga. Kami
-      berupaya menjaga keamanan Aplikasi, tetapi tidak ada metode transmisi
-      atau penyimpanan elektronik yang sepenuhnya aman.
+      Seluruh komunikasi data antara Aplikasi dan server dilakukan melalui
+      koneksi terenkripsi (HTTPS/TLS) dan dilindungi aturan akses database.
+      Meski kami menerapkan langkah perlindungan yang wajar, tidak ada metode
+      transmisi atau penyimpanan elektronik yang sepenuhnya bebas risiko.
     </p>
   </section>
 
   <section>
-    <h2>7. Akurasi data dan penafian</h2>
+    <h2>7. Akurasi Data dan Penafian</h2>
     <p>
-      Data pelacakan dan tarif bersumber dari pihak ketiga. Ketepatan,
-      kelengkapan, dan ketersediaannya bergantung pada masing-masing kurir dan
-      penyedia data, sehingga dapat berbeda dari tarif atau status sebenarnya.
+      Data pelacakan dan tarif bersumber dari penyedia data pihak ketiga.
+      Ketepatan, kelengkapan, dan ketersediaannya bergantung pada masing-masing
+      kurir, sehingga dapat berbeda dari tarif atau status aktual di lapangan.
       <strong>Aplikasi ini tidak berafiliasi dengan, disponsori oleh, atau
-      didukung oleh kurir mana pun.</strong> Nama kurir hanya disebut untuk
-      menjelaskan layanan yang tersedia.
+      didukung oleh perusahaan kurir mana pun.</strong> Nama kurir hanya
+      dicantumkan untuk menjelaskan layanan yang tersedia.
     </p>
   </section>
 
   <section>
-    <h2>8. Privasi anak</h2>
+    <h2>8. Privasi Anak</h2>
     <p>
       Aplikasi tidak ditujukan untuk anak di bawah usia 13 tahun, dan kami
-      tidak dengan sengaja mengumpulkan data pribadi dari anak-anak.
+      tidak dengan sengaja mengumpulkan data pribadi dari anak-anak. Jika Anda
+      mengetahui bahwa anak di bawah usia 13 tahun telah mendaftarkan akun,
+      silakan hubungi kami agar data tersebut segera dihapus.
     </p>
   </section>
 
   <section>
-    <h2>9. Hak Anda</h2>
+    <h2>9. Penghapusan Akun dan Data</h2>
     <p>
-      Karena kami tidak menyimpan data pribadi Anda di server kami, tidak ada
-      akun atau data yang perlu kami hapus. Untuk data yang diproses pihak
-      ketiga (Binderbyte dan Google), silakan merujuk ke kebijakan masing-masing.
+      Anda berhak meminta penghapusan akun beserta seluruh data terkait kapan
+      saja melalui salah satu cara berikut:
+    </p>
+    <ol>
+      <li>
+        <strong>Melalui Pengaturan di Dalam Aplikasi:</strong> Buka Aplikasi,
+        masuk ke tab <strong>Pengaturan</strong>, lalu pilih menu penghapusan
+        akun (jika tersedia pada versi Aplikasi Anda) dan ikuti petunjuk
+        konfirmasi.
+      </li>
+      <li>
+        <strong>Melalui Permintaan Email:</strong> Kirimkan email ke
+        <a href="mailto:anseb541@gmail.com?subject=Permintaan%20Penghapusan%20Akun%20-%20Cek%20Ongkir%20dan%20Resi">anseb541@gmail.com</a>
+        menggunakan alamat email yang terdaftar pada Aplikasi dengan subjek
+        <strong>"Permintaan Penghapusan Akun - Cek Ongkir dan Resi"</strong>.
+      </li>
+    </ol>
+
+    <h3>Data yang Dihapus dan Waktu Pemrosesan</h3>
+    <ul>
+      <li>
+        <strong>Data yang dihapus permanen:</strong> Akun autentikasi pengguna
+        (ID pengguna, alamat email, dan tautan masuk Akun Google) serta seluruh
+        catatan profil dan sisa saldo poin pada server database kami.
+      </li>
+      <li>
+        <strong>Data lokal di perangkat:</strong> Riwayat nomor resi yang
+        tersimpan di perangkat dapat Anda hapus melalui tombol hapus riwayat di
+        Aplikasi atau dengan mencopot pemasangan (<em>uninstall</em>) Aplikasi.
+      </li>
+      <li>
+        <strong>Waktu pemrosesan:</strong> Permintaan penghapusan melalui
+        email akan diproses dan diselesaikan maksimal dalam <strong>7 hari kerja</strong>
+        setelah permintaan diterima.
+      </li>
+    </ul>
+
+    <div class="notice-box">
+      <strong>Catatan Penting:</strong> Penghapusan akun bersifat permanen dan
+      tidak dapat dibatalkan. Seluruh sisa kuota poin yang belum digunakan pada
+      akun tersebut akan ikut terhapus dan tidak dapat dipulihkan kembali.
+    </div>
+  </section>
+
+  <section>
+    <h2>10. Hak Anda</h2>
+    <p>
+      Selain penghapusan akun, Anda berhak mengakses informasi akun yang
+      terdaftar dan memperbarui pengaturan privasi iklan melalui perangkat
+      Anda. Untuk data yang diproses oleh pihak ketiga (Binderbyte dan Google),
+      silakan merujuk pada kebijakan privasi masing-masing layanan.
     </p>
   </section>
 
   <section>
-    <h2>10. Perubahan kebijakan</h2>
+    <h2>11. Perubahan Kebijakan</h2>
     <p>
-      Kami dapat memperbarui kebijakan ini sewaktu-waktu. Perubahan akan
-      dipublikasikan di halaman ini dengan tanggal pembaruan terbaru.
+      Kami dapat memperbarui kebijakan privasi ini sewaktu-waktu menyesuaikan
+      pembaruan fitur atau ketentuan hukum yang berlaku. Setiap perubahan akan
+      dipublikasikan di halaman ini beserta tanggal pembaruan terbaru.
     </p>
   </section>
 
   <section>
-    <h2>11. Hubungi kami</h2>
+    <h2>12. Hubungi Kami</h2>
     <p>
-      Pertanyaan tentang kebijakan ini dapat dikirim ke:
+      Pertanyaan mengenai kebijakan privasi maupun permintaan penghapusan akun
+      dapat dikirimkan ke:
       <a href="mailto:anseb541@gmail.com">anseb541@gmail.com</a>
     </p>
   </section>
